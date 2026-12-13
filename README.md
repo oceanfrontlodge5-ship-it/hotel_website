@@ -12,6 +12,8 @@ It is a plain static site with no build step:
 - `images/`: photos and icons. `fonts/`: Playfair Display and Source Sans 3, served from this site (SIL Open
   Font License, see `fonts/OFL.txt`).
 - `404.html`: the page shown for addresses that don't exist.
+- `hotel-feedback.html` and `hotel-feedback.js`: the Oceanfront Lodge guest feedback page,
+  https://seasiderestaurantbar.com/hotel-feedback (see "Hotel feedback page" below).
 - `vercel.json`: redirects (www to the bare domain, `/index.html` to `/`, and the old site's real pages to the
   matching section) and caching and security headers.
 - `robots.txt`, `sitemap.xml`, `favicon.ico`.
@@ -63,5 +65,14 @@ branch and merge it into `main` when it is ready to go live.
   delete or rename it. After a change is live, ask them to re-crawl the page:
   `curl "https://api.indexnow.org/indexnow?url=https://seasiderestaurantbar.com/&key=b7e9d7684edfe2c0f0c01c74dc568e86"`
   (HTTP 200 or 202 means accepted).
+- **Hotel feedback page** (`/hotel-feedback`, added 2026-12-13): a feedback form for Oceanfront Lodge guests. The
+  form sends each message to the hotel team's Slack channel #room_full through a small AWS Lambda
+  (`hotel_feedback`, us-west-1; its code, set-up notes and deploy script are in
+  `~/Documents/Mywork/hotel/aws lambda deployment/hotel_feedback/`). The form's `data-endpoint` holds the Lambda's
+  address. The "No issues, everything was great" button opens Google's review form for the lodge
+  (`https://search.google.com/local/writereview?placeid=ChIJfalUTExm0FQR3gFPgNwTTCk`). The same link is on the
+  thank-you screen after a guest sends feedback, so every guest is invited to review: Google's review policy
+  doesn't allow asking only satisfied guests ("review gating"), and doing so can get reviews removed. Keep it that
+  way. The page is `noindex` and not in the sitemap; `vercel.json` rewrites `/hotel-feedback` to the file.
 - **Link to the hotel**: `containedInPlace` in the JSON-LD points at `https://oceanfrontlodge1.com/#hotel`, the `@id` of
   the hotel's own structured data on oceanfrontlodge1.com. If either side changes, change both together.

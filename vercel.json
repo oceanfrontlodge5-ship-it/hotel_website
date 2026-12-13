@@ -47,6 +47,10 @@
     { "source": "/career", "destination": "/", "permanent": true },
     { "source": "/career/", "destination": "/", "permanent": true }
   ],
+  "rewrites": [
+    { "source": "/hotel-feedback", "destination": "/hotel-feedback.html" },
+    { "source": "/hotel-feedback/", "destination": "/hotel-feedback.html" }
+  ],
   "headers": [
     {
       "source": "/images/(.*)",
