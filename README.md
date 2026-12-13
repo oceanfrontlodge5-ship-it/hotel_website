@@ -74,5 +74,8 @@ branch and merge it into `main` when it is ready to go live.
   thank-you screen after a guest sends feedback, so every guest is invited to review: Google's review policy
   doesn't allow asking only satisfied guests ("review gating"), and doing so can get reviews removed. Keep it that
   way. The page is `noindex` and not in the sitemap; `vercel.json` rewrites `/hotel-feedback` to the file.
+  Unlike the rest of the site it shows the Oceanfront Lodge seal, not the restaurant logo, in the header and
+  footer (`images/oceanfront-lodge-logo.png`: the seal from `~/Documents/Mywork/hotel/hotel logo/3354-Oceanfront-Lodge-Logo-01.png`
+  on a white disc so it reads on the dark footer), and its header logo links to oceanfrontlodge1.com.
 - **Link to the hotel**: `containedInPlace` in the JSON-LD points at `https://oceanfrontlodge1.com/#hotel`, the `@id` of
   the hotel's own structured data on oceanfrontlodge1.com. If either side changes, change both together.
