@@ -77,5 +77,9 @@ branch and merge it into `main` when it is ready to go live.
   Unlike the rest of the site it shows the Oceanfront Lodge seal, not the restaurant logo, in the header and
   footer (`images/oceanfront-lodge-logo.png`: the seal from `~/Documents/Mywork/hotel/hotel logo/3354-Oceanfront-Lodge-Logo-01.png`
   on a white disc so it reads on the dark footer), and its header logo links to oceanfrontlodge1.com.
+  A note near the top ("About the green card in your bathroom") tells guests not to worry about the green
+  "Dear Guest" price card in the bathrooms (owner, 2026-12-13: the card is only there to discourage items being
+  taken). It covers normal use and the item prices only, not the card's smoking or damage lines. Remove the note
+  if the cards are replaced.
 - **Link to the hotel**: `containedInPlace` in the JSON-LD points at `https://oceanfrontlodge1.com/#hotel`, the `@id` of
   the hotel's own structured data on oceanfrontlodge1.com. If either side changes, change both together.
