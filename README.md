@@ -77,10 +77,10 @@ branch and merge it into `main` when it is ready to go live.
   Unlike the rest of the site it shows the Oceanfront Lodge seal, not the restaurant logo, in the header and
   footer (`images/oceanfront-lodge-logo.png`: the seal from `~/Documents/Mywork/hotel/hotel logo/3354-Oceanfront-Lodge-Logo-01.png`
   on a white disc so it reads on the dark footer), and its header logo links to oceanfrontlodge1.com.
-  A note near the top ("About the green card in your bathroom") tells guests not to worry about the green
-  "Dear Guest" price card in the bathrooms (owner, 2026-12-13: the card is only there to discourage items being
-  taken). It covers normal use and the item prices only, not the card's smoking or damage lines. Remove the note
-  if the cards are replaced. Its photo (`images/room-left-trashed.webp`, with a `.jpg` fallback) is a cropped still
+  A note near the top ("About the green sign in your bathroom", owner's wording of 2026-12-13) says the charges on
+  the green "Dear Guest" price sign in the bathrooms have hardly ever been enforced, except smoking: strictly
+  prohibited in all rooms and balconies, $250. It says the sign is there for guests who take items home or trash
+  a room. Reword or remove the note if the signs are replaced. Its photo (`images/room-left-trashed.webp`, with a `.jpg` fallback) is a cropped still
   from the owner's video of a room left trashed (Slack, 20261212_113546.mp4, at 19.8 s); it shows no people or
   guest details.
 - **Link to the hotel**: `containedInPlace` in the JSON-LD points at `https://oceanfrontlodge1.com/#hotel`, the `@id` of
