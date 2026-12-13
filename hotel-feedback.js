@@ -1,5 +1,5 @@
 // Hotel guest feedback form: sends the message to the hotel team's Slack (#room_full) through a small AWS Lambda
-// (form's data-endpoint). The "No issues" button and the thank-you screen link to the Google review form.
+// (form's data-endpoint). The thank-you screen links to the Google review form.
 (() => {
   const form = document.getElementById('feedback-form');
   if (!form) return;

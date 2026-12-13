@@ -1043,42 +1043,14 @@ summary:focus-visible {
   color: var(--color-muted);
 }
 
-.feedback-great {
-  margin-top: 32px;
-  text-align: center;
-}
-
-.feedback-great-btn {
-  width: 100%;
-  max-width: 440px;
-  min-height: 56px;
-  font-size: 17px;
-}
-
-.feedback-note,
 .feedback-small {
   margin-top: 10px;
   font-size: 14px;
   color: var(--color-muted);
 }
 
-.feedback-or {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin: 40px 0 28px;
-  font-size: 13px;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: var(--color-muted);
-}
-
-.feedback-or::before,
-.feedback-or::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: var(--color-line);
+.feedback-form {
+  margin-top: 40px;
 }
 
 .feedback-form-title {

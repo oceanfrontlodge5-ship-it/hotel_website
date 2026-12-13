@@ -69,11 +69,11 @@ branch and merge it into `main` when it is ready to go live.
   form sends each message to the hotel team's Slack channel #room_full through a small AWS Lambda
   (`hotel_feedback`, us-west-1; its code, set-up notes and deploy script are in
   `~/Documents/Mywork/hotel/aws lambda deployment/hotel_feedback/`). The form's `data-endpoint` holds the Lambda's
-  address. The "No issues, everything was great" button opens Google's review form for the lodge
-  (`https://search.google.com/local/writereview?placeid=ChIJfalUTExm0FQR3gFPgNwTTCk`). The same link is on the
-  thank-you screen after a guest sends feedback, so every guest is invited to review: Google's review policy
-  doesn't allow asking only satisfied guests ("review gating"), and doing so can get reviews removed. Keep it that
-  way. The page is `noindex` and not in the sitemap; `vercel.json` rewrites `/hotel-feedback` to the file.
+  address. The thank-you screen after a guest sends feedback links to Google's review form for the lodge
+  (`https://search.google.com/local/writereview?placeid=ChIJfalUTExm0FQR3gFPgNwTTCk`). The page's original
+  "No issues, everything was great" button to the same form was removed on the owner's request (2026-12-13).
+  Never show the review link only to satisfied guests: Google's review policy forbids that ("review gating"), and
+  it can get reviews removed. The page is `noindex` and not in the sitemap; `vercel.json` rewrites `/hotel-feedback` to the file.
   Unlike the rest of the site it shows the Oceanfront Lodge seal, not the restaurant logo, in the header and
   footer (`images/oceanfront-lodge-logo.png`: the seal from `~/Documents/Mywork/hotel/hotel logo/3354-Oceanfront-Lodge-Logo-01.png`
   on a white disc so it reads on the dark footer), and its header logo links to oceanfrontlodge1.com.
