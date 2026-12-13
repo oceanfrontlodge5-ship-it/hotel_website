@@ -66,7 +66,8 @@ branch and merge it into `main` when it is ready to go live.
   `curl "https://api.indexnow.org/indexnow?url=https://seasiderestaurantbar.com/&key=b7e9d7684edfe2c0f0c01c74dc568e86"`
   (HTTP 200 or 202 means accepted).
 - **Hotel feedback page** (`/hotel-feedback`, added 2026-12-13): a feedback form for Oceanfront Lodge guests. The
-  form sends each message to the hotel team's Slack channel #room_full through a small AWS Lambda
+  form sends each message to the hotel team's Slack channel (the Lambda's `SLACK_CHANNEL`: C0CS0CJJAN7 since
+  2026-12-13, #room_full before that) through a small AWS Lambda
   (`hotel_feedback`, us-west-1; its code, set-up notes and deploy script are in
   `~/Documents/Mywork/hotel/aws lambda deployment/hotel_feedback/`). The form's `data-endpoint` holds the Lambda's
   address. The thank-you screen after a guest sends feedback links to Google's review form for the lodge
