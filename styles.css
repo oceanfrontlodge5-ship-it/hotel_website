@@ -1021,25 +1021,65 @@ summary:focus-visible {
   margin-top: 10px;
 }
 
-.feedback-callout-photo {
+.feedback-gallery {
   margin-top: 12px;
-  text-align: center;
 }
 
-.feedback-callout-photo picture {
+/* Sideways strip of photos. The next photo peeks in at the edge, so it's clear there are more. */
+.feedback-gallery-track {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  padding-bottom: 8px;
+}
+
+.feedback-gallery-track:focus-visible {
+  outline: 2px solid var(--color-label);
+  outline-offset: 2px;
+}
+
+/* A thin scrollbar that stays visible: macOS hides scrollbars by default, which hides the cue for mouse users. */
+.feedback-gallery-track::-webkit-scrollbar {
+  height: 6px;
+}
+
+.feedback-gallery-track::-webkit-scrollbar-track {
+  border-radius: 3px;
+  background: var(--color-line);
+}
+
+.feedback-gallery-track::-webkit-scrollbar-thumb {
+  border-radius: 3px;
+  background: #8fa3b3;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .feedback-gallery-track {
+    scrollbar-width: thin;
+    scrollbar-color: #8fa3b3 var(--color-line);
+  }
+}
+
+.feedback-gallery-item {
+  flex: 0 0 min(200px, 70%);
+  scroll-snap-align: start;
+}
+
+.feedback-gallery-item picture {
   display: block;
 }
 
-.feedback-callout-photo img {
+.feedback-gallery-item img {
   width: 100%;
-  max-width: 320px;
-  margin: 0 auto;
   border-radius: 4px;
 }
 
-.feedback-callout-photo figcaption {
+.feedback-gallery figcaption {
   margin-top: 6px;
   font-size: 13px;
+  text-align: center;
   color: var(--color-muted);
 }
 

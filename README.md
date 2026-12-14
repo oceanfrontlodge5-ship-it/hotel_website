@@ -81,8 +81,11 @@ branch and merge it into `main` when it is ready to go live.
   A note near the top ("About the green sign in your bathroom", owner's wording of 2026-12-13) says the charges on
   the green "Dear Guest" price sign in the bathrooms have hardly ever been enforced, except smoking: strictly
   prohibited in all rooms and balconies, $250. It says the sign is there for guests who take items home or trash
-  a room. Reword or remove the note if the signs are replaced. Its photo (`images/room-left-trashed.webp`, with a `.jpg` fallback) is a cropped still
-  from the owner's video of a room left trashed (Slack, 20261212_113546.mp4, at 19.8 s); it shows no people or
-  guest details.
+  a room. Reword or remove the note if the signs are replaced. Below it, a sideways-scrolling strip of six photos
+  (`images/room-left-trashed*.webp`, each with a `.jpg` fallback, 720×900) shows that room from different angles:
+  desk (19.8 s), bathtub (7.5 s), bathroom sink (4.5 s), armchair (24.5 s), between the beds (15.25 s) and the
+  bedroom (11.25 s). All are cropped stills from the owner's video of one room left trashed (Slack,
+  20261212_113546.mp4). They show no people, faces, mirror reflections or guest details: check any new still for
+  those before adding it (the video's last seconds show the filmer's feet).
 - **Link to the hotel**: `containedInPlace` in the JSON-LD points at `https://oceanfrontlodge1.com/#hotel`, the `@id` of
   the hotel's own structured data on oceanfrontlodge1.com. If either side changes, change both together.
